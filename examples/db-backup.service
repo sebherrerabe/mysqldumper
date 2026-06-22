@@ -1,0 +1,6 @@
+[Unit]
+Description=db-backup automated database backup
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/db-backup backup
